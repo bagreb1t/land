@@ -1,0 +1,96 @@
+/* 1. RESET BÁSICO (Para não dar vazamento) */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* padding não aumentar o tamanho da caixa */
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #4c89ff; 
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* 2. CONTAINER PAI (Usando Flexbox Horizontal) */
+.landing-pai {
+    display: flex;
+    width: 900px;
+    height: 500px;
+    background-color: white;
+    border-radius: 20px;
+   
+    box-shadow: 0 10px 30px rgba(0,0,0,0.6); 
+}
+
+/* LADO ESQUERDO: Texto e Formulário (Flexbox Vertical) */
+.lado-esquerdo {
+    width: 50%;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Centraliza o grupo de textos verticalmente */
+    
+}
+
+/* LADO DIREITO: Imagem de Fundo (Cozinheira) */
+.lado-direito {
+    width: 60%;
+    display: flex;
+    justify-content: right;
+    overflow: hidden;
+   
+    
+}
+
+/* --- ESTILOS DE TEXTO --- */
+.logo-area {
+  
+    text-align: center;
+    margin-right: 10px;
+    filter: drop-shadow(2px 2px 5px #101010);
+}
+
+.content h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+    
+}
+
+.texto {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+
+.dados {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    
+}
+
+.dados input {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* O BOTÃO (CTA) */
+.dados button {
+    background-color: #26bba6; 
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s; 
+}
+
+.dados button:hover {
+    background-color: #1e998a; 
+}
+
